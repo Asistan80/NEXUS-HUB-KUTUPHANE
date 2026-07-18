@@ -1,0 +1,11 @@
+{
+  "name": "MYAPP1",
+  "main": "main.js",
+  "window": {
+    "title": "Benim Uygulamam",
+    "icon": "icon.png",
+    "width": 800,
+    "height": 600,
+    "maximized": true
+  }
+}
